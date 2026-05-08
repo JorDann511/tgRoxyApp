@@ -1,0 +1,1 @@
+web: gunicorn telegram_proxy_backend:app
